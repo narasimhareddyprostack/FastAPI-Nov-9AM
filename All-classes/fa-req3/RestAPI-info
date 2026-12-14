@@ -1,0 +1,50 @@
+Rest API -1
+--------------------
+usage : Get product using product ID
+Rest API URL: http://127.0.0.1:8000/products/{pid}
+Method Type:GET
+Required Fields: None
+Access Type:Public
+
+Rest API -2
+--------------------
+usage :Get products using category in path
+Rest API URL: http://127.0.0.1:8000/category/Toys
+Method Type:GET
+Required Fields: None
+Access Type:Public
+
+
+Rest API -3
+--------------------
+usage :Get products below a maximum price
+Rest API URL: http://127.0.0.1:8000/products/price/1000
+Method Type:GET
+Required Fields: None
+Access Type:Public
+
+Rest API-4
+-------------------------------------
+Usage: Search product by keyword
+API URL: http://127.0.0.1:8000/search/watch
+Method Type:GET
+Required Fields: None 
+Access Type:Public 
+
+
+Rest API-5
+-------------------------------------
+Usage: Get product discount using product ID
+API URL: http://127.0.0.1:8000/products/1/discount
+Method Type:GET
+Required Fields: None 
+Access Type:Public 
+
+
+API 6: Filter products by category
+API 7: Filter products by minimum and maximum price
+API 8: Sort products by price
+API 9: Pagination
+API 10: Multiple query parameters
+API 11: Get product details using request header
+API 12: Add a new product using POST

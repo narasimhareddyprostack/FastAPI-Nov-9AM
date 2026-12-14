@@ -1,0 +1,40 @@
+Rest API -1
+---------------
+usage: Application Root Request
+API URL: http://127.0.0.1:8000/
+Method Type:GET
+Requried Fields:None 
+Access Type:public
+
+Rest API -2
+---------------
+usage: Fetch all products
+API URL: http://127.0.0.1:8000/products 
+Method Type:GET
+Requried Fields:None 
+Access Type:public
+
+Rest API -3
+---------------
+usage: Fetch product by Id
+API URL: http://127.0.0.1:8000/products/1
+Method Type:GET
+Requried Fields:None 
+Access Type:public
+
+Rest API -4
+---------------
+usage: create new product
+API URL: http://127.0.0.1:8000/products/create 
+Method Type:POST 
+Requried Fields:pid,pname,price,category 
+Access Type:public
+
+
+Rest API -5
+---------------
+usage: get product details by id 
+API URL: http://127.0.0.1:8000/products/1/details 
+Method Type:POST 
+Requried Fields:pid,pname,price,category 
+Access Type:public

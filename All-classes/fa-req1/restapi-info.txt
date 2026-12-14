@@ -1,0 +1,28 @@
+Rest API -1
+----------
+usage: Get all Products
+Rest aPI URL: http://127.0.0.1:8000/products
+Method Type:GET
+Required Fields: None
+Access Type: Public
+
+Rest API-2
+---------
+usage: Get product by Id
+Rest aPI URL: http://127.0.0.1:8000/products/101
+Rest aPI URL: http://127.0.0.1:8000/products/102
+Method Type:GET
+Required Fields: None
+Access Type: Public
+
+Rest API-3
+---------
+usage: Get all  Products based on categroy
+Rest aPI URL: http://127.0.0.1:8000/category/stationary
+Rest aPI URL: http://127.0.0.1:8000/category/electrnic
+Rest aPI URL: http://127.0.0.1:8000/category/fashion
+Method Type:GET
+Required Fields: None
+Access Type: Public
+
+

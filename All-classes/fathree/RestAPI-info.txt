@@ -1,0 +1,36 @@
+Rest API-1
+----------
+Usage: create new employee
+API URL: http://127.0.0.1:8000/emp/create 
+Method Type:POST 
+Required fields: ---
+Access Type:Public
+
+Rest API-2
+----------
+Usage: update  employee
+API URL: http://127.0.0.1:8000/emp/update 
+Method Type:PUT
+Required fields: ---
+Access Type:Public
+
+
+
+Rest API-3
+----------
+Usage: fetch all products 
+API URL: http://127.0.0.1:8000/product/all 
+         http://127.0.0.1:8000/product/
+Method Type:GET
+Required fields: None
+Access Type:Public
+
+
+
+Rest API-4
+----------
+Usage: delete product by pid  
+API URL: http://127.0.0.1:8000/product/101
+Method Type:DELETE
+Required fields: None
+Access Type:Public

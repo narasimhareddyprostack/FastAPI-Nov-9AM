@@ -1,0 +1,13 @@
+Rest API-1
+---------------------
+usage:Root Request
+API URL: http://127.0.0.1:8000/
+Method Type:GET
+
+Rest API-2
+---------------------
+usage:fetch all users
+API URL: http://127.0.0.1:8000/user/all
+Method Type:GET
+Requried Fields:None
+
